@@ -1,0 +1,44 @@
+{
+  "load_factor": {
+    "OLS": {
+      "mae": 0.104346,
+      "rmse": 0.165971,
+      "r2": -0.4794,
+      "r2_no_covid": 0.2774
+    },
+    "RandomForest": {
+      "mae": 0.080303,
+      "rmse": 0.12974,
+      "r2": 0.096,
+      "r2_no_covid": 0.292
+    },
+    "XGBoost": {
+      "mae": 0.081329,
+      "rmse": 0.132358,
+      "r2": 0.0591,
+      "r2_no_covid": 0.2647
+    },
+    "_non_covid_rows": 144
+  },
+  "rasm": {
+    "OLS": {
+      "mae": 0.016843,
+      "rmse": 0.023715,
+      "r2": 0.7744,
+      "r2_no_covid": 0.8228
+    },
+    "RandomForest": {
+      "mae": 0.02118,
+      "rmse": 0.026784,
+      "r2": 0.7122,
+      "r2_no_covid": 0.7482
+    },
+    "XGBoost": {
+      "mae": 0.021905,
+      "rmse": 0.027621,
+      "r2": 0.694,
+      "r2_no_covid": 0.7161
+    },
+    "_non_covid_rows": 144
+  }
+}

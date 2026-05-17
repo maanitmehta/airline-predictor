@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: airpred
+    runtime: python
+    buildCommand: pip install -r requirements.txt && python run_sprint3.py
+    startCommand: gunicorn app:server --workers 2 --timeout 120 --bind 0.0.0.0:$PORT
+    envVars:
+      - key: FRED_API_KEY
+        sync: false    # set manually in Render dashboard — never commit the key

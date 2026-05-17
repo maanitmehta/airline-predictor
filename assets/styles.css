@@ -1,0 +1,138 @@
+/* ── Dropdown dark theme fix ─────────────────────────────────────────────── */
+/* Covers both old (Select-*) and new (react-select) class name formats      */
+
+.dark-dropdown .Select-control,
+.dark-dropdown .Select--multi .Select-control {
+    background-color: #0d1117 !important;
+    border-color: #30363d !important;
+    color: #c9d1d9 !important;
+}
+
+.dark-dropdown .Select-menu-outer {
+    background-color: #161b22 !important;
+    border-color: #30363d !important;
+    z-index: 9999 !important;
+}
+
+.dark-dropdown .Select-option {
+    background-color: #161b22 !important;
+    color: #c9d1d9 !important;
+}
+
+.dark-dropdown .Select-option:hover,
+.dark-dropdown .Select-option.is-focused {
+    background-color: #21262d !important;
+    color: #58a6ff !important;
+}
+
+.dark-dropdown .Select-value-label {
+    color: #c9d1d9 !important;
+}
+
+.dark-dropdown .Select-multi-value-wrapper {
+    background-color: #0d1117 !important;
+}
+
+.dark-dropdown .Select-value {
+    background-color: #21262d !important;
+    border-color: #30363d !important;
+    color: #c9d1d9 !important;
+}
+
+/* react-select v5+ (Dash 2.14+) */
+.dark-dropdown [class$="-control"] {
+    background-color: #0d1117!important;
+    border-color: #30363d !important;
+}
+
+.dark-dropdown [class$="-menu"] {
+    background-color: #161b22 !important;
+    border: 1px solid #30363d !important;
+    z-index: 9999 !important;
+}
+
+.dark-dropdown [class$="-option"] {
+    background-color: #161b22 !important;
+    color: #c9d1d9 !important;
+}
+
+.dark-dropdown [class$="-option"]:hover {
+    background-color: #21262d !important;
+    color: #58a6ff !important;
+}
+
+.dark-dropdown [class$="-multiValue"] {
+    background-color: #21262d !important;
+}
+
+.dark-dropdown [class$="-multiValueLabel"] {
+    color: #c9d1d9 !important;
+}
+
+.dark-dropdown [class$="-Input"] input {
+    color: #c9d1d9 !important;
+}
+
+.dark-dropdown [class$="-singleValue"] {
+    color: #c9d1d9 !important;
+}
+
+/* ── Model selector button group ─────────────────────────────────────────── */
+.model-btn-group .form-check-label {
+    cursor: pointer;
+    padding: 5px 14px;
+    border-radius: 6px;
+    border: 1px solid #30363d;
+    margin-right: 6px;
+    font-family: monospace;
+    font-size: 12px;
+    color: #c9d1d9;
+    background-color: #161b22;
+    transition: background-color 0.15s, color 0.15s, border-color 0.15s;
+    user-select: none;
+}
+
+.model-btn-group .form-check-label:hover {
+    border-color: #58a6ff;
+    color: #58a6ff;
+}
+
+.model-btn-group .form-check-input:checked + .form-check-label {
+    background-color: #58a6ff;
+    border-color: #58a6ff;
+    color: #0d1117;
+    font-weight: 700;
+}
+
+.model-btn-group .form-check-input {
+    display: none;
+}
+
+.model-btn-group .form-check {
+    padding-left: 0;
+    display: inline-block;
+}
+
+/* ── KPI cards ───────────────────────────────────────────────────────────── */
+.kpi-card {
+    background-color: #161b22;
+    border: 1px solid #30363d;
+    border-radius: 8px;
+    padding: 16px 20px;
+    margin-bottom: 16px;
+}
+
+.kpi-value {
+    font-size: 28px;
+    font-weight: 700;
+    font-family: monospace;
+    color: #58a6ff;
+    line-height: 1.2;
+}
+
+.kpi-delta-pos { color: #3fb950; font-family: monospace; font-size: 13px; }
+.kpi-delta-neg { color: #ff7b72; font-family: monospace; font-size: 13px; }
+.kpi-label     { color: #8b949e; font-family: monospace; font-size: 12px; margin-top: 4px; }
+
+/* ── Loading spinner colour ──────────────────────────────────────────────── */
+._dash-loading-callback { opacity: 0.4; transition: opacity 0.2s; }

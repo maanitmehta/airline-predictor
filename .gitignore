@@ -1,0 +1,15 @@
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.env
+.DS_Store
+*.ipynb_checkpoints
+
+# raw source data stays local (re-fetchable via run_sprint1.py)
+data/raw/
+data/processed/
+
+# feature parquet is re-generatable but small enough to commit
+# models and features ARE committed so the app works without running the pipeline on Render
+models/*.pkl
