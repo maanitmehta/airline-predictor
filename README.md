@@ -75,7 +75,7 @@ Train/test split is strictly time-based: **2000–2019 train, 2020–2024 test**
 ```bash
 git clone https://github.com/maanitmehta/airline-predictor.git
 cd airline-predictor
-python3 -m venv venv && source venv/bin/activate
+python3 -m venv venv && source venv/bin/activate   # Windows: venv\Scripts\activate
 pip install -r requirements.txt
 
 # FRED API key — free at fred.stlouisfed.org/docs/api/api_key.html
